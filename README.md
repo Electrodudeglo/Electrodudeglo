@@ -27,7 +27,6 @@ That experience shaped how I approach engineering today: data-first, insight-dri
 - **Laravel** (Full stack PHP framework)
 - **React**
 - **NextJS**
-- 
 
 ### **Cloud & Infrastructure**
 - **AWS EC2**  
